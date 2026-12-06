@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION whenever you change any file so phones get the update.
-const VERSION = "gastos-v2";
+const VERSION = "gastos-v3";
 const FILES = ["./", "index.html", "manifest.webmanifest", "config.js", "icon-192.png", "icon-512.png", "icon-maskable.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
